@@ -1,0 +1,381 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body
+{
+    background: #f7f5f2;
+    color: #2b2b2b;
+}
+
+img
+{
+    display: block;
+    max-width: 100%;
+}
+
+a
+{
+    color: inherit;
+}
+
+header
+{
+    background: #162235;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img
+{
+    width: 32%;
+}
+
+.logo span
+{
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+nav
+{
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+nav a
+{
+    color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+}
+
+nav a[href="pedido.html"]
+{
+    background: rgb(66, 148, 58);
+    border-radius: 8px;
+}
+
+nav a[href="pedido.html"]:hover
+{
+    background: rgba(95, 129, 92, 0.8);
+}
+
+nav a:hover,
+nav a.active
+{
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+}
+
+main
+{
+    padding: 30px 24px 50px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.section-title
+{
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.section-title h2
+{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.section-title p
+{
+    color: #000000;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.banner
+{
+    position: relative;
+    margin-bottom: 40px;
+    overflow: hidden;
+    width: 100vw; 
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.banner img
+{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.banner-text
+{
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+    color: white;
+    max-width: 520px;
+    text-shadow: 0 10px 18px rgba(0, 0, 0, 0.35);
+}
+
+.banner-text h1
+{
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.banner-text p
+{
+    font-size: 1.05rem;
+    margin-bottom: 18px;
+}
+
+.btn
+{
+    display: inline-block;
+    background: #f15b2a;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-primary
+{
+    background: #2a58f1;
+}
+
+.section-destacados
+{   
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.card1
+{
+    position: relative left 0;
+    display: flex;
+}
+.card2
+{
+    position: relative right 0;
+    display: flex;
+}
+
+.destacados
+{
+    display: flex;
+    gap: 24px;
+}
+
+.card-destacado, 
+.card img:hover
+{
+    background: white;
+    transform: scale(1.1);
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(102, 72, 72, 0.08);
+}
+
+
+.card img
+{
+    width: 100%;
+    height: 220px;
+    display: grid;
+}
+
+.card
+{
+    padding: 18px;
+}
+
+.card h3
+{
+    margin: 16px 0 8px;
+    font-size: 1.2rem;
+}
+
+.card p
+{
+    line-height: 1.7;
+    color: #555;
+}
+
+.grid-menu
+{
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.promo-grid
+{
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.locales
+{
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.promo button
+{
+    margin-top: 14px;
+    border: none;
+    padding: 12px 16px;
+    background: #162235;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.about
+{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.imagen-local
+{
+    width: 100%;
+    border-radius: 16px;
+}
+
+.about-text
+{
+    display: grid;
+    gap: 16px;
+}
+
+form
+{
+    display: grid;
+    gap: 16px;
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+input,
+select,
+textarea
+{
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d4d2cf;
+    border-radius: 12px;
+    font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus
+{
+    outline: 2px solid #f15b2a;
+    border-color: transparent;
+}
+
+button[type="submit"]
+{
+    width: fit-content;
+    background: #162235;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+footer
+{
+    margin-top: 30px;
+    border-top: 1px solid #e2ded9;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1180px;
+    margin: 0 auto 40px;
+}
+
+footer h4
+{
+    margin-bottom: 10px;
+}
+
+@media (max-width: 860px)
+{
+    .banner img
+    {
+        height: 300px;
+    }
+
+    .banner-text h1
+    {
+        font-size: 2rem;
+    }
+
+    .about
+    {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 620px)
+{
+    header
+    {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav
+    {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .banner-text
+    {
+        left: 18px;
+        right: 18px;
+        bottom: 18px;
+    }
+
+    .promo button,
+    button[type="submit"]
+    {
+        width: 100%;
+    }
+}
